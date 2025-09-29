@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IEEE Societies | IEEE Student Branch SMVITM</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header { padding: 120px 0 40px; background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); }
+        .page-title { font-size: 2.2rem; margin: 0; }
+        .content { padding: 40px 0 80px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.25rem; }
+        .soc { background: #fff; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); padding: 1.25rem; }
+        .soc h3 { margin: 0 0 0.25rem 0; }
+        .soc p { margin: 0; }
+        .soc a { display: inline-block; margin-top: 0.75rem; text-decoration:none; color:#667eea; font-weight:600; }
+        .top-nav { position: sticky; top: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid #e9ecef; z-index: 20; }
+        .top-nav .container { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 20px; }
+        .brand { font-weight: 700; color: #667eea; text-decoration: none; }
+        .menu { display: flex; gap: 1rem; }
+        .menu a { text-decoration: none; color: #333; font-weight: 500; }
+        .menu a:hover { color: #667eea; }
+    </style>
+</head>
+<body>
+    <header class="top-nav">
+        <div class="container">
+            <a href="index.html" class="brand">IEEE SB SMVITM</a>
+            <nav class="menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="team.html">Team</a>
+                <a href="achievements.html">Achievements</a>
+                <a href="publications.html">Publications</a>
+                <a href="societies.html">IEEE Societies</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">IEEE Societies at SMVITM</h1>
+            <p class="section-subtitle">Explore our active societies and their initiatives.</p>
+        </div>
+    </section>
+
+    <main class="content">
+        <div class="container">
+            <div class="grid">
+                <div class="soc">
+                    <h3>IEEE Communication Society (ComSoc)</h3>
+                    <p>Workshops on wireless, 5G/6G, IoT, and networking.</p>
+                    <a href="society-comsoc.html">View ComSoc</a>
+                </div>
+                <div class="soc">
+                    <h3>IEEE Computer Society (CS)</h3>
+                    <p>Coding clubs, AI/ML, cloud, and open-source contributions.</p>
+                    <a href="society-computer.html">View Computer Society</a>
+                </div>
+                <div class="soc">
+                    <h3>IEEE SIGHT</h3>
+                    <p>Humanitarian technology for social good and community impact.</p>
+                    <a href="society-sight.html">View SIGHT</a>
+                </div>
+                <div class="soc">
+                    <h3>IEEE Women in Engineering (WIE)</h3>
+                    <p>Mentorship, leadership, and inclusion initiatives for women in tech.</p>
+                    <a href="society-wie.html">View WIE</a>
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
+

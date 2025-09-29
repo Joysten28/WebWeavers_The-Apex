@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IEEE Student Branch SMVITM</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Fallback for Font Awesome -->
+    <style>
+        .fas:before {
+            content: "●";
+        }
+
+        .fa-check-circle:before {
+            content: "✓";
+        }
+
+        .fa-clock:before {
+            content: "⏰";
+        }
+
+        .fa-star:before {
+            content: "★";
+        }
+    </style>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span>IEEE SB SMVITM</span>
+            </div>
+            <div class="nav-menu">
+                <a href="home.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="team.html" class="nav-link">Team</a>
+                <a href="achievements.html" class="nav-link">Achievements</a>
+                <a href="publications.html" class="nav-link">Publications</a>
+                <a href="societies.html" class="nav-link">IEEE Societies</a>
+            </div>
+            <a class="nav-cta" href="societies.html">Explore</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <img src="ieee-logo.png" alt="IEEE - Advancing Technology for Humanity" class="hero-logo">
+                <h1 class="hero-title">IEEE Student Branch <span class="gradient-text">SMVITM</span></h1>
+                <p class="hero-subtitle">A student-led community advancing technology through learning, research, and service. Join us for talks, workshops, projects, competitions, and humanitarian initiatives.</p>
+                <div class="hero-buttons">
+                    <a class="btn btn-primary" href="societies.html">Explore Societies</a>
+                    <a class="btn btn-secondary" href="publications.html">View Publications</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Active Volunteers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">30+</span>
+                        <span class="stat-label">Events/Year</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">10+</span>
+                        <span class="stat-label">Publications/Year</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <img src="download.png" alt="IEEE Student Branch visual" class="hero-image">
+                <div class="dashboard-mockup">
+                    <div class="mockup-header">
+                        <div class="mockup-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="mockup-content">
+                        <div class="task-card">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Complete project proposal</span>
+                        </div>
+                        <div class="task-card">
+                            <i class="fas fa-clock"></i>
+                            <span>Review team feedback</span>
+                        </div>
+                        <div class="task-card">
+                            <i class="fas fa-star"></i>
+                            <span>Plan Q4 strategy</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Benefits Section -->
+    <section class="benefits" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What We Do</h2>
+                <p class="section-subtitle">Technical programs, research, competitions, and outreach under IEEE at SMVITM</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card" data-benefit="collaboration">
+                    <div class="benefit-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Workshops & Study Circles</h3>
+                    <p>Hands-on learning in AI/ML, IoT, communications, software, and more.</p>
+                    <div class="benefit-details">
+                        <ul>
+                            <li>Weekly coding and research meetups</li>
+                            <li>Hardware labs and project mentorship</li>
+                            <li>Speaker sessions with industry experts</li>
+                            <li>Peer learning and leadership</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="benefit-card" data-benefit="automation">
+                    <div class="benefit-icon">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Humanitarian Tech</h3>
+                    <p>IEEE SIGHT projects addressing real community needs through engineering.</p>
+                    <div class="benefit-details">
+                        <ul>
+                            <li>Assistive technologies</li>
+                            <li>Rural connectivity pilots</li>
+                            <li>Energy and environment monitoring</li>
+                            <li>Community partnerships</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="benefit-card" data-benefit="analytics">
+                    <div class="benefit-icon">
+                        <i class="fas fa-trophy"></i>
+                    </div>
+                    <h3>Competitions & Achievements</h3>
+                    <p>Hackathons, paper contests, and accolades at national and international levels.</p>
+                    <div class="benefit-details">
+                        <ul>
+                            <li>Teams for coding and robotics</li>
+                            <li>Paper presentations and journals</li>
+                            <li>Project showcases</li>
+                            <li>Leadership development</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="benefit-card" data-benefit="security">
+                    <div class="benefit-icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <h3>Community & Mentorship</h3>
+                    <p>Mentorship circles, alumni connects, and inclusive programs via WIE.</p>
+                    <div class="benefit-details">
+                        <ul>
+                            <li>Mentor-mentee programs</li>
+                            <li>Career guidance sessions</li>
+                            <li>Resume and interview prep</li>
+                            <li>Inclusive student community</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof Section -->
+    <section class="social-proof">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Trusted by Leading Companies</h2>
+                <p class="section-subtitle">Join thousands of teams who've transformed their productivity</p>
+            </div>
+            <div class="testimonials">
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"TaskFlow Pro revolutionized how our team collaborates. We've seen a 40% increase in
+                            productivity since implementing it."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face"
+                                alt="Sarah Johnson">
+                        </div>
+                        <div class="author-info">
+                            <h4>Sarah Johnson</h4>
+                            <span>VP of Operations, TechCorp</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"The automation features saved us hours every week. It's like having an extra team member
+                            that never sleeps."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face"
+                                alt="Michael Chen">
+                        </div>
+                        <div class="author-info">
+                            <h4>Michael Chen</h4>
+                            <span>Project Manager, InnovateLab</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-content">
+                        <p>"Finally, a tool that actually understands how modern teams work. The interface is intuitive
+                            and the features are powerful."</p>
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?w=100&h=100&fit=crop&crop=face"
+                                alt="Emily Rodriguez">
+                        </div>
+                        <div class="author-info">
+                            <h4>Emily Rodriguez</h4>
+                            <span>Team Lead, CreativeStudio</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="company-logos">
+                <div class="logo-item">TechCorp</div>
+                <div class="logo-item">InnovateLab</div>
+                <div class="logo-item">CreativeStudio</div>
+                <div class="logo-item">DataFlow</div>
+                <div class="logo-item">CloudSync</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get Involved</h2>
+                <p class="section-subtitle">Join a society, attend events, and start building impactful projects</p>
+            </div>
+            <div class="steps">
+                <div class="step" data-step="setup">
+                    <div class="step-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>1. Join</h3>
+                    <p>Become a member and pick your areas of interest.</p>
+                    <div class="step-details">
+                        <div class="detail-item">
+                            <i class="fas fa-check"></i>
+                            <span>Import existing projects</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check"></i>
+                            <span>Set up team permissions</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check"></i>
+                            <span>Choose from templates</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="step" data-step="organize">
+                    <div class="step-icon">
+                        <i class="fas fa-sitemap"></i>
+                    </div>
+                    <h3>2. Learn</h3>
+                    <p>Attend workshops, talks, and study circles across societies.</p>
+                    <div class="step-details">
+                        <div class="detail-item">
+                            <i class="fas fa-check"></i>
+                            <span>Create project boards</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check"></i>
+                            <span>Set deadlines and priorities</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check"></i>
+                            <span>Assign tasks to team members</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="step" data-step="collaborate">
+                    <div class="step-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3>3. Build & Publish</h3>
+                    <p>Work on projects, publish papers, and compete in hackathons.
+                    </p>
+                    <div class="step-details">
+                        <div class="detail-item">
+                            <i class="fas fa-check"></i>
+                            <span>Real-time collaboration</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check"></i>
+                            <span>Automated progress tracking</span>
+                        </div>
+                        <div class="detail-item">
+                            <i class="fas fa-check"></i>
+                            <span>Performance insights</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Primary CTA Section -->
+    <section class="primary-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to join IEEE SMVITM?</h2>
+                <p>Explore our societies, find your interest, and start contributing.</p>
+                <div class="cta-buttons">
+                    <a class="btn btn-primary btn-large" href="societies.html">Explore Societies</a>
+                    <a class="btn btn-outline btn-large" href="team.html">Meet the Team</a>
+                </div>
+                <div class="cta-features">
+                    <div class="feature">
+                        <i class="fas fa-check"></i>
+                        <span>Student-led initiatives</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check"></i>
+                        <span>Workshops and projects</span>
+                    </div>
+                    <div class="feature">
+                        <i class="fas fa-check"></i>
+                        <span>Open to all branches</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing" id="pricing" style="display:none">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Simple, Transparent Pricing</h2>
+                <p class="section-subtitle">Choose the plan that fits your team's needs</p>
+            </div>
+            <div class="pricing-toggle">
+                <span class="toggle-label">Monthly</span>
+                <label class="toggle-switch">
+                    <input type="checkbox" id="pricing-toggle">
+                    <span class="toggle-slider"></span>
+                </label>
+                <span class="toggle-label">Annual <span class="discount">Save 20%</span></span>
+            </div>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Starter</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount monthly">9</span>
+                            <span class="amount annual">7</span>
+                            <span class="period">/user/month</span>
+                        </div>
+                        <p>Perfect for small teams getting started</p>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Up to 5 team members</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Unlimited projects</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Basic automation</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Email support</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-outline">Get Started</button>
+                </div>
+                <div class="pricing-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <div class="pricing-header">
+                        <h3>Professional</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount monthly">19</span>
+                            <span class="amount annual">15</span>
+                            <span class="period">/user/month</span>
+                        </div>
+                        <p>Ideal for growing teams and businesses</p>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Up to 25 team members</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Advanced automation</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Analytics & reporting</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Priority support</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>API access</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary">Get Started</button>
+                </div>
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3>Enterprise</h3>
+                        <div class="price">
+                            <span class="currency">$</span>
+                            <span class="amount monthly">39</span>
+                            <span class="amount annual">31</span>
+                            <span class="period">/user/month</span>
+                        </div>
+                        <p>For large organizations with advanced needs</p>
+                    </div>
+                    <div class="pricing-features">
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Unlimited team members</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Custom integrations</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Advanced security</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Dedicated support</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check"></i>
+                            <span>Custom training</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-outline">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Everything you need to know about TaskFlow Pro</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>How quickly can I get started?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>You can be up and running in under 5 minutes! Simply sign up, create your workspace, and
+                            start adding team members. We also provide helpful onboarding guides and templates to get
+                            you started quickly.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Can I import my existing projects?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Yes! We support importing from popular project management tools like Asana, Trello,
+                            Monday.com, and Jira. You can also import CSV files or use our API for custom integrations.
+                        </p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>Is my data secure?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutely. We use enterprise-grade security with end-to-end encryption, SOC 2 compliance,
+                            and regular security audits. Your data is stored in secure, geographically distributed data
+                            centers.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3>What integrations are available?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>We integrate with over 100+ popular tools including Slack, Microsoft Teams, Google Workspace,
+                            GitHub, Salesforce, and many more. We also provide a robust API for custom integrations.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-tasks"></i>
+                        <span>TaskFlow Pro</span>
+                    </div>
+                    <p>Transform your team's productivity with the ultimate project management platform.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#">Integrations</a></li>
+                        <li><a href="#">API</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Partners</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Status</a></li>
+                        <li><a href="#">Community</a></li>
+                        <li><a href="#">Training</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-legal">
+                    <p>&copy; 2024 TaskFlow Pro. All rights reserved.</p>
+                    <div class="legal-links">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Terms of Service</a>
+                        <a href="#">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Benefit Details -->
+    <div class="modal" id="benefit-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title"></h3>
+                <button class="modal-close" id="modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="modal-body">
+            </div>
+        </div>
+    </div>
+
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="main.js"></script>
+</body>
+
+</html>

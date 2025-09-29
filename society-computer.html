@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IEEE Computer Society | SMVITM</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header { padding: 120px 0 40px; background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); }
+        .content { padding: 40px 0 80px; }
+        .grid { display:grid; grid-template-columns: 2fr 1fr; gap:1.25rem; }
+        .card { background:#fff; border-radius:12px; box-shadow:0 4px 20px rgba(0,0,0,0.08); padding:1.25rem; }
+        @media (max-width: 900px){ .grid{ grid-template-columns:1fr; } }
+        .top-nav { position: sticky; top: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid #e9ecef; z-index: 20; }
+        .top-nav .container { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 20px; }
+        .brand { font-weight: 700; color: #667eea; text-decoration: none; }
+        .menu { display: flex; gap: 1rem; }
+        .menu a { text-decoration: none; color: #333; font-weight: 500; }
+        .menu a:hover { color: #667eea; }
+    </style>
+</head>
+<body>
+    <header class="top-nav">
+        <div class="container">
+            <a href="home.html" class="brand">IEEE SB SMVITM</a>
+            <nav class="menu">
+                <a href="home.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="team.html">Team</a>
+                <a href="achievements.html">Achievements</a>
+                <a href="publications.html">Publications</a>
+                <a href="societies.html">IEEE Societies</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>IEEE Computer Society (CS)</h1>
+            <p class="section-subtitle">Algorithms, systems, AI/ML, cloud-native, and open-source at SMVITM.</p>
+        </div>
+    </section>
+
+    <main class="content">
+        <div class="container grid">
+            <div class="card">
+                <h2>About</h2>
+                <p>The Computer Society nurtures software craftsmanship through coding clubs, project cohorts, and research circles.</p>
+                <h3 class="mt-2">Tracks</h3>
+                <ul>
+                    <li>AI/ML and data science</li>
+                    <li>Systems, OS, and networks</li>
+                    <li>Web, mobile, and cloud-native</li>
+                    <li>Cybersecurity and privacy</li>
+                </ul>
+                <h3 class="mt-2">Programs</h3>
+                <ul>
+                    <li>Open-source contribution sprints</li>
+                    <li>Paper reading group and seminars</li>
+                    <li>DevOps and containerization bootcamps</li>
+                </ul>
+            </div>
+            <aside class="card">
+                <h3>Contacts</h3>
+                <p>Faculty Mentor: cs@sode-edu.in</p>
+                <p>Student Chair: cs-chair@sode-edu.in</p>
+            </aside>
+        </div>
+    </main>
+</body>
+</html>
+

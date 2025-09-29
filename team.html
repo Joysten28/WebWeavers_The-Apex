@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Team | IEEE Student Branch SMVITM</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header { padding: 120px 0 40px; background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); }
+        .page-title { font-size: 2.2rem; margin: 0; }
+        .content { padding: 40px 0 80px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.25rem; }
+        .member { background: #fff; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); padding: 1rem; text-align: center; }
+        .avatar { width: 96px; height: 96px; border-radius: 50%; background: #e9ecef; margin: 0 auto 0.75rem; }
+        .role { color: #667eea; font-weight: 600; font-size: 0.95rem; }
+        .top-nav { position: sticky; top: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid #e9ecef; z-index: 20; }
+        .top-nav .container { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 20px; }
+        .brand { font-weight: 700; color: #667eea; text-decoration: none; }
+        .menu { display: flex; gap: 1rem; }
+        .menu a { text-decoration: none; color: #333; font-weight: 500; }
+        .menu a:hover { color: #667eea; }
+    </style>
+    <script>
+        document.addEventListener('DOMContentLoaded', function(){
+            const members = [
+                { name: 'Faculty Advisor', role: 'Branch Counselor', dept: 'ECE' },
+                { name: 'Chair', role: 'Student Chair', dept: 'CSE' },
+                { name: 'Vice Chair', role: 'Student Vice Chair', dept: 'EEE' },
+                { name: 'Secretary', role: 'Branch Secretary', dept: 'ISE' },
+                { name: 'Treasurer', role: 'Branch Treasurer', dept: 'ME' },
+                { name: 'WIE Chair', role: 'WIE Chair', dept: 'CSE' },
+                { name: 'SIGHT Lead', role: 'SIGHT Lead', dept: 'ECE' },
+                { name: 'ComSoc Chair', role: 'Communication Society Chair', dept: 'ECE' },
+                { name: 'CS Chair', role: 'Computer Society Chair', dept: 'CSE' }
+            ];
+            const grid = document.getElementById('team-grid');
+            grid.innerHTML = members.map(m => `
+                <div class="member">
+                    <div class="avatar"></div>
+                    <h3>${m.name}</h3>
+                    <div class="role">${m.role}</div>
+                    <p style="margin:0.5rem 0 0;color:#666">Dept: ${m.dept}</p>
+                </div>
+            `).join('');
+        });
+    </script>
+    
+    
+</head>
+<body>
+    <header class="top-nav">
+        <div class="container">
+            <a href="index.html" class="brand">IEEE SB SMVITM</a>
+            <nav class="menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="team.html">Team</a>
+                <a href="achievements.html">Achievements</a>
+                <a href="publications.html">Publications</a>
+                <a href="societies.html">IEEE Societies</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Our Team</h1>
+            <p class="section-subtitle">Student leaders and mentors who drive IEEE at SMVITM.</p>
+        </div>
+    </section>
+
+    <main class="content">
+        <div class="container">
+            <div id="team-grid" class="grid"></div>
+        </div>
+    </main>
+</body>
+</html>
+

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achievements | IEEE Student Branch SMVITM</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header { padding: 120px 0 40px; background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); }
+        .page-title { font-size: 2.2rem; margin: 0; }
+        .content { padding: 40px 0 80px; }
+        .timeline { position: relative; margin: 0; padding: 0; }
+        .timeline::before { content: ''; position: absolute; left: 12px; top: 0; bottom: 0; width: 2px; background:#e1e5e9; }
+        .entry { list-style: none; position: relative; margin-left: 40px; padding: 1rem 1rem 1rem 1rem; background:#fff; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); margin-bottom: 1rem; }
+        .dot { position: absolute; left: -28px; top: 18px; width: 16px; height: 16px; background: #667eea; border-radius: 50%; box-shadow: 0 0 0 4px #eef2ff; }
+        .meta { color:#667eea; font-weight:600; font-size:0.95rem; margin-bottom:0.25rem; }
+        .top-nav { position: sticky; top: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid #e9ecef; z-index: 20; }
+        .top-nav .container { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 20px; }
+        .brand { font-weight: 700; color: #667eea; text-decoration: none; }
+        .menu { display: flex; gap: 1rem; }
+        .menu a { text-decoration: none; color: #333; font-weight: 500; }
+        .menu a:hover { color: #667eea; }
+    </style>
+</head>
+<body>
+    <header class="top-nav">
+        <div class="container">
+            <a href="index.html" class="brand">IEEE SB SMVITM</a>
+            <nav class="menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="team.html">Team</a>
+                <a href="achievements.html">Achievements</a>
+                <a href="publications.html">Publications</a>
+                <a href="societies.html">IEEE Societies</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Achievements</h1>
+            <p class="section-subtitle">Awards, recognitions, and milestones by our student branch.</p>
+        </div>
+    </section>
+
+    <main class="content">
+        <div class="container">
+            <ul class="timeline" id="achievements-list"></ul>
+        </div>
+    </main>
+
+    <script>
+        const data = [
+            { when: '2025', title: 'Best Student Branch Activities', desc: 'Recognized for year-long technical and outreach programs.' },
+            { when: '2024', title: 'Winner - National Hackathon', desc: 'Team SMVITM clinched 1st place among 150+ teams.' },
+            { when: '2024', title: 'IEEE Day Mega Event', desc: 'Hosted 800+ participants across workshops and contests.' },
+            { when: '2023', title: 'Outstanding WIE Affinity Group', desc: 'Celebrated impact through mentorship and outreach.' }
+        ];
+        const list = document.getElementById('achievements-list');
+        list.innerHTML = data.map(item => `
+            <li class="entry">
+                <span class="dot"></span>
+                <div class="meta">${item.when}</div>
+                <h3 style="margin:0 0 0.25rem 0;">${item.title}</h3>
+                <p style="margin:0;color:#666">${item.desc}</p>
+            </li>
+        `).join('');
+    </script>
+</body>
+</html>
+

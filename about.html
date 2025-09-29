@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | IEEE Student Branch SMVITM</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-header { padding: 120px 0 40px; background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); }
+        .breadcrumb { color: #666; font-size: 0.95rem; margin-bottom: 0.75rem; }
+        .page-title { font-size: 2.2rem; margin: 0; }
+        .content { padding: 40px 0 80px; }
+        .grid-two { display: grid; grid-template-columns: 2fr 1fr; gap: 2rem; }
+        .card { background: #fff; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.08); padding: 1.5rem; }
+        .list { margin-left: 1rem; }
+        .list li { margin: 0.4rem 0; }
+        @media (max-width: 900px){ .grid-two { grid-template-columns: 1fr; } .page-header{ padding-top: 100px; } }
+        .top-nav { position: sticky; top: 0; background: rgba(255,255,255,0.95); backdrop-filter: blur(10px); border-bottom: 1px solid #e9ecef; z-index: 20; }
+        .top-nav .container { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 20px; }
+        .brand { font-weight: 700; color: #667eea; text-decoration: none; }
+        .menu { display: flex; gap: 1rem; }
+        .menu a { text-decoration: none; color: #333; font-weight: 500; }
+        .menu a:hover { color: #667eea; }
+    </style>
+</head>
+<body>
+    <header class="top-nav">
+        <div class="container">
+            <a href="index.html" class="brand">IEEE SB SMVITM</a>
+            <nav class="menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="team.html">Team</a>
+                <a href="achievements.html">Achievements</a>
+                <a href="publications.html">Publications</a>
+                <a href="societies.html">IEEE Societies</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <div class="breadcrumb">Home / About Us</div>
+            <h1 class="page-title">About IEEE Student Branch SMVITM</h1>
+            <p class="section-subtitle">Fostering innovation, leadership, and technical excellence among students.</p>
+        </div>
+    </section>
+
+    <main class="content">
+        <div class="container grid-two">
+            <div class="card">
+                <h2>Who We Are</h2>
+                <p>IEEE Student Branch at Shri Madhwa Vadiraja Institute of Technology and Management (SMVITM) is a vibrant community of students passionate about technology, research, and professional growth. We organize technical talks, hands-on workshops, hackathons, and outreach programs throughout the year.</p>
+                <h3 class="mt-2">Objectives</h3>
+                <ul class="list">
+                    <li>Promote learning in emerging technologies and engineering best practices.</li>
+                    <li>Provide platforms for collaboration, mentorship, and leadership.</li>
+                    <li>Encourage research, publications, and participation in IEEE events.</li>
+                    <li>Serve society through impactful humanitarian initiatives.</li>
+                </ul>
+                <h3 class="mt-2">What We Do</h3>
+                <p>Our branch regularly hosts events under various IEEE societies including Communication Society, Computer Society, SIGHT, and WIE. We collaborate with industry experts and alumni to bring real-world perspectives to campus.</p>
+            </div>
+            <aside class="card">
+                <h3>Quick Links</h3>
+                <ul class="list">
+                    <li><a href="societies.html">IEEE Societies @ SMVITM</a></li>
+                    <li><a href="publications.html">Student Publications</a></li>
+                    <li><a href="achievements.html">Recent Achievements</a></li>
+                </ul>
+                <h3 class="mt-2">Contact</h3>
+                <p>Email: ieee@sode-edu.in</p>
+            </aside>
+        </div>
+    </main>
+</body>
+</html>
+
